@@ -30,6 +30,7 @@ We strongly encourage you to extend the list of applications by your support. If
 * With a 1Msps 12-bit ADC, XMC1000 microcontrollers are outstanding in their price / performance class
 MultiCAN provides connectivity with 2 nodes and 32 message objects
 
+
 ### XMC4000 Key Features
 * ARM® Cortex®-M4 with floating point unit (FPU), single-cycle DSP MAC, 80-144MHz CPU frequency
 * Up to 2MB embedded Flash with 22ns access time and error correction unit
@@ -48,3 +49,11 @@ Up to 6xCAN
 * Battery-backed real-time clock with calendar function and time-based or external wake-up capabilities
 * Extended temperature range up to 125°C ambient temperature
 
+## Examples Supported
+
+| Board          | Example   | Description |
+| -----------    | -----------        |------------
+| XMC4700 Relax Kit        |Hardware Serial(Multiserial)|A hardware serial, as the name suggests, denotes that a dedicated piece of hardware (UART) enables Serial communication. **SERIAL1 PINS - 0(RX), 1(TX)** ![image](https://user-images.githubusercontent.com/37465483/172311370-587316f2-331a-4eae-ae09-3efb83663fa0.png)
+
+
+|       |               |
