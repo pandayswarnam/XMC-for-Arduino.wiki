@@ -56,4 +56,9 @@ Up to 6xCAN
 | XMC4700 Relax Kit        |Hardware Serial(Multiserial)|A hardware serial, as the name suggests, denotes that a dedicated piece of hardware (UART) enables Serial communication. **SERIAL1 PINS - 0(RX), 1(TX)** ![image](https://user-images.githubusercontent.com/37465483/172311370-587316f2-331a-4eae-ae09-3efb83663fa0.png)
 
 
-|       |               |
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+| <ul><li>item1</li><li>item2</li></ul>| See the list | from the first column|
